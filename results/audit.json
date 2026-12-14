@@ -1,0 +1,1159 @@
+{
+ "alt_chapter": {
+  "imputed": [
+   {
+    "0": 37,
+    "1": 63,
+    "None": 12
+   },
+   {
+    "0": 1,
+    "1": 7,
+    "2": 8,
+    "3": 3,
+    "None": 93
+   }
+  ]
+ },
+ "chapters": 81,
+ "checks": 1792,
+ "critical": {
+  "an_gong_niu_huang_wan": [
+   "yu_jin"
+  ],
+  "ba_zhen_tang": [
+   "ren_shen"
+  ],
+  "ba_zheng_san": [
+   "che_qian_zi",
+   "qu_mai",
+   "bian_xu",
+   "deng_xin_cao"
+  ],
+  "bai_hu_tang": [
+   "geng_mi"
+  ],
+  "bai_tou_weng_tang": [
+   "bai_tou_weng",
+   "qin_pi"
+  ],
+  "ban_xia_bai_zhu_tian_ma_tang": [
+   "tian_ma"
+  ],
+  "ban_xia_hou_po_tang": [
+   "zi_su_ye"
+  ],
+  "ban_xia_xie_xin_tang": [
+   "gan_jiang",
+   "da_zao"
+  ],
+  "bao_he_wan": [
+   "shan_zha",
+   "lai_fu_zi"
+  ],
+  "bei_mu_gua_lou_san": [
+   "chuan_bei_mu"
+  ],
+  "bu_yang_huan_wu_tang": [
+   "di_long"
+  ],
+  "bu_zhong_yi_qi_tang": [
+   "sheng_ma"
+  ],
+  "chai_ge_jie_ji_tang": [
+   "ge_gen",
+   "qiang_huo"
+  ],
+  "chuan_xiong_cha_tiao_san": [
+   "bai_zhi",
+   "qiang_huo"
+  ],
+  "da_bu_yin_wan": [
+   "gui_ban_jiao",
+   "huang_bai"
+  ],
+  "da_chai_hu_tang": [
+   "da_huang"
+  ],
+  "da_cheng_qi_tang": [
+   "mang_xiao"
+  ],
+  "da_qing_long_tang": [
+   "ma_huang",
+   "gui_zhi",
+   "da_zao"
+  ],
+  "dang_gui_bu_xue_tang": [
+   "huang_qi"
+  ],
+  "dang_gui_si_ni_tang": [
+   "gui_zhi",
+   "da_zao"
+  ],
+  "dao_chi_san": [
+   "mu_tong",
+   "dan_zhu_ye"
+  ],
+  "ding_chuan_tang": [
+   "bai_guo",
+   "sang_bai_pi",
+   "kuan_dong_hua",
+   "zi_su_zi"
+  ],
+  "du_huo_ji_sheng_tang": [
+   "sang_ji_sheng",
+   "du_zhong",
+   "qin_jiao",
+   "shu_di_huang"
+  ],
+  "er_chen_tang": [
+   "chen_pi"
+  ],
+  "er_miao_san": [
+   "huang_bai"
+  ],
+  "fang_ji_huang_qi_tang": [
+   "fang_ji"
+  ],
+  "gan_lu_xiao_du_dan": [
+   "shi_chang_pu",
+   "huo_xiang",
+   "bai_dou_kou",
+   "she_gan"
+  ],
+  "ge_xia_zhu_yu_tang": [
+   "tao_ren",
+   "hong_hua",
+   "wu_yao",
+   "yan_hu_suo",
+   "xiang_fu",
+   "wu_ling_zhi"
+  ],
+  "gui_pi_tang": [
+   "suan_zao_ren",
+   "long_yan_rou"
+  ],
+  "gui_zhi_tang": [
+   "gui_zhi"
+  ],
+  "hao_qin_qing_dan_tang": [
+   "qing_hao",
+   "chen_pi",
+   "zhu_ru"
+  ],
+  "huai_hua_san": [
+   "huai_hua"
+  ],
+  "huang_lian_jie_du_tang": [
+   "zhi_zi"
+  ],
+  "huang_qi_gui_zhi_wu_wu_tang": [
+   "gui_zhi"
+  ],
+  "huo_xiang_zheng_qi_san": [
+   "huo_xiang",
+   "zi_su_ye",
+   "bai_zhi"
+  ],
+  "jia_wei_xiao_yao_san": [
+   "chai_hu",
+   "bo_he"
+  ],
+  "jin_gui_shen_qi_wan": [
+   "fu_zi",
+   "gui_zhi"
+  ],
+  "jin_ling_zi_san": [
+   "chuan_lian_zi",
+   "yan_hu_suo"
+  ],
+  "jiu_wei_qiang_huo_tang": [
+   "huang_qin"
+  ],
+  "li_zhong_tang": [
+   "gan_jiang"
+  ],
+  "ling_jiao_gou_teng_tang": [
+   "ling_yang_jiao",
+   "gou_teng",
+   "sang_ye",
+   "ju_hua"
+  ],
+  "liu_wei_di_huang_wan": [
+   "shan_zhu_yu",
+   "ze_xie"
+  ],
+  "long_dan_xie_gan_tang": [
+   "long_dan_cao"
+  ],
+  "ma_huang_tang": [
+   "ma_huang",
+   "gui_zhi",
+   "xing_ren"
+  ],
+  "ma_xing_shi_gan_tang": [
+   "ma_huang"
+  ],
+  "ma_zi_ren_wan": [
+   "huo_ma_ren"
+  ],
+  "mai_men_dong_tang": [
+   "mai_dong"
+  ],
+  "mu_li_san": [
+   "ma_huang_gen",
+   "huang_qi"
+  ],
+  "ping_wei_san": [
+   "cang_zhu"
+  ],
+  "pu_ji_xiao_du_yin": [
+   "lian_qiao",
+   "jiang_can",
+   "ban_lan_gen",
+   "sheng_ma"
+  ],
+  "qing_hao_bie_jia_tang": [
+   "bie_jia"
+  ],
+  "qing_qi_hua_tan_wan": [
+   "tian_nan_xing",
+   "zhi_shi"
+  ],
+  "qing_wei_san": [
+   "sheng_ma"
+  ],
+  "qing_ying_tang": [
+   "jin_yin_hua",
+   "dan_shen"
+  ],
+  "ren_shen_bai_du_san": [
+   "chai_hu"
+  ],
+  "san_ren_tang": [
+   "xing_ren",
+   "bai_dou_kou",
+   "yi_yi_ren",
+   "hua_shi",
+   "tong_cao"
+  ],
+  "sang_ju_yin": [
+   "sang_ye",
+   "ju_hua",
+   "jie_geng",
+   "lu_gen"
+  ],
+  "sang_piao_xiao_san": [
+   "sang_piao_xiao",
+   "gui_ban_jiao",
+   "shi_chang_pu"
+  ],
+  "sang_xing_tang": [
+   "sang_ye"
+  ],
+  "shao_yao_tang": [
+   "bai_shao",
+   "bing_lang"
+  ],
+  "shen_ling_bai_zhu_san": [
+   "fu_ling",
+   "yi_yi_ren",
+   "sha_ren"
+  ],
+  "sheng_hua_tang": [
+   "tao_ren",
+   "gan_jiang"
+  ],
+  "sheng_mai_san": [
+   "ren_shen",
+   "wu_wei_zi"
+  ],
+  "shi_pi_san": [
+   "mu_gua"
+  ],
+  "shi_quan_da_bu_tang": [
+   "shu_di_huang"
+  ],
+  "shi_zao_tang": [
+   "yuan_hua",
+   "gan_sui",
+   "da_ji"
+  ],
+  "si_jun_zi_tang": [
+   "ren_shen"
+  ],
+  "si_ni_san": [
+   "chai_hu"
+  ],
+  "si_ni_tang": [
+   "gan_cao"
+  ],
+  "si_shen_wan": [
+   "bu_gu_zhi",
+   "wu_zhu_yu"
+  ],
+  "si_sheng_wan": [
+   "he_ye",
+   "ai_ye"
+  ],
+  "si_wu_tang": [
+   "shu_di_huang"
+  ],
+  "su_zi_jiang_qi_tang": [
+   "zi_su_zi"
+  ],
+  "suan_zao_ren_tang": [
+   "suan_zao_ren"
+  ],
+  "tao_he_cheng_qi_tang": [
+   "da_huang",
+   "gui_zhi"
+  ],
+  "tao_hong_si_wu_tang": [
+   "tao_ren",
+   "hong_hua"
+  ],
+  "tian_ma_gou_teng_yin": [
+   "gou_teng",
+   "shi_jue_ming",
+   "niu_xi",
+   "sang_ji_sheng",
+   "yi_mu_cao",
+   "ye_jiao_teng"
+  ],
+  "tiao_wei_cheng_qi_tang": [
+   "mang_xiao"
+  ],
+  "tong_xie_yao_fang": [
+   "fang_feng"
+  ],
+  "wan_dai_tang": [
+   "shan_yao",
+   "jing_jie"
+  ],
+  "wen_dan_tang": [
+   "zhu_ru",
+   "zhi_shi"
+  ],
+  "wen_pi_tang": [
+   "da_huang",
+   "gan_jiang"
+  ],
+  "wu_ling_san": [
+   "zhu_ling",
+   "ze_xie",
+   "gui_zhi"
+  ],
+  "wu_mei_wan": [
+   "wu_mei"
+  ],
+  "wu_zhu_yu_tang": [
+   "wu_zhu_yu",
+   "sheng_jiang"
+  ],
+  "xi_jiao_di_huang_tang": [
+   "shui_niu_jiao"
+  ],
+  "xian_fang_huo_ming_yin": [
+   "ru_xiang",
+   "mo_yao",
+   "tian_hua_fen"
+  ],
+  "xiao_chai_hu_tang": [
+   "sheng_jiang"
+  ],
+  "xiao_cheng_qi_tang": [
+   "da_huang",
+   "hou_po"
+  ],
+  "xiao_feng_san": [
+   "jing_jie",
+   "fang_feng",
+   "chan_tui",
+   "ku_shen"
+  ],
+  "xiao_ji_yin_zi": [
+   "pu_huang"
+  ],
+  "xiao_jian_zhong_tang": [
+   "yi_tang"
+  ],
+  "xiao_qing_long_tang": [
+   "gui_zhi"
+  ],
+  "xiao_xian_xiong_tang": [
+   "gua_lou"
+  ],
+  "xiao_yao_san": [
+   "bai_zhu",
+   "sheng_jiang"
+  ],
+  "xuan_fu_dai_zhe_tang": [
+   "xuan_fu_hua"
+  ],
+  "xue_fu_zhu_yu_tang": [
+   "hong_hua"
+  ],
+  "yang_he_tang": [
+   "rou_gui",
+   "ma_huang",
+   "bai_jie_zi"
+  ],
+  "yi_guan_jian": [
+   "sha_shen",
+   "gou_qi_zi",
+   "chuan_lian_zi"
+  ],
+  "yin_chen_hao_tang": [
+   "yin_chen"
+  ],
+  "yin_qiao_san": [
+   "lian_qiao",
+   "dan_dou_chi",
+   "lu_gen"
+  ],
+  "you_gui_wan": [
+   "tu_si_zi",
+   "fu_zi"
+  ],
+  "yu_nu_jian": [
+   "mai_dong"
+  ],
+  "yu_ping_feng_san": [
+   "fang_feng"
+  ],
+  "yue_ju_wan": [
+   "xiang_fu",
+   "lai_fu_zi"
+  ],
+  "zhen_gan_xi_feng_tang": [
+   "niu_xi",
+   "tian_dong",
+   "yin_chen",
+   "mai_ya"
+  ],
+  "zhen_ren_yang_zang_tang": [
+   "ying_su_ke",
+   "he_zi"
+  ],
+  "zhen_wu_tang": [
+   "fu_zi",
+   "sheng_jiang"
+  ],
+  "zhi_gan_cao_tang": [
+   "gan_cao",
+   "e_jiao",
+   "gui_zhi"
+  ],
+  "zhu_ling_tang": [
+   "zhu_ling",
+   "ze_xie",
+   "e_jiao"
+  ],
+  "zi_xue_dan": [
+   "xuan_shen",
+   "mang_xiao",
+   "bing_pian"
+  ],
+  "zuo_gui_wan": [
+   "lu_jiao_jiao",
+   "tu_si_zi"
+  ]
+ },
+ "full": {
+  "chapter": {
+   "0": {
+    "0": 37,
+    "1": 53,
+    "lost": 22
+   },
+   "1": {
+    "0": 1,
+    "1": 5,
+    "2": 5,
+    "3": 3,
+    "lost": 98
+   },
+   "2": {
+    "1": 1,
+    "2": 3,
+    "4": 1,
+    "lost": 107
+   },
+   "3": {
+    "3": 1,
+    "lost": 111
+   }
+  },
+  "formula": {
+   "0": {
+    "0": 37,
+    "1": 75
+   },
+   "1": {
+    "0": 1,
+    "1": 8,
+    "2": 10,
+    "3": 3,
+    "lost": 90
+   },
+   "2": {
+    "1": 1,
+    "2": 4,
+    "3": 1,
+    "4": 1,
+    "lost": 105
+   },
+   "3": {
+    "3": 2,
+    "lost": 110
+   }
+  },
+  "row": {
+   "0": {
+    "0": 37,
+    "1": 75
+   },
+   "1": {
+    "0": 1,
+    "1": 8,
+    "2": 14,
+    "3": 6,
+    "4": 2,
+    "5": 1,
+    "lost": 80
+   },
+   "2": {
+    "1": 1,
+    "2": 5,
+    "3": 2,
+    "4": 4,
+    "lost": 100
+   },
+   "3": {
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "lost": 109
+   }
+  },
+  "text": {
+   "0": {
+    "0": 37,
+    "lost": 75
+   },
+   "1": {
+    "0": 1,
+    "lost": 111
+   },
+   "2": {
+    "lost": 112
+   },
+   "3": {
+    "lost": 112
+   }
+  }
+ },
+ "grid": {
+  "chapter": [
+   [
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    null,
+    1,
+    0,
+    0,
+    null,
+    1,
+    0,
+    0,
+    0,
+    1,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    null,
+    1,
+    0,
+    0,
+    null,
+    1,
+    0,
+    0,
+    0,
+    1,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    null,
+    1,
+    0,
+    0,
+    null,
+    1,
+    0,
+    0,
+    0,
+    1,
+    null,
+    null,
+    null,
+    null,
+    1,
+    1,
+    null,
+    0,
+    1,
+    1,
+    null,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    1,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    2,
+    null,
+    null,
+    null,
+    3,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  "formula": [
+   [
+    1,
+    1,
+    null,
+    2,
+    0,
+    0,
+    null,
+    1,
+    0,
+    0,
+    null,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    null,
+    2,
+    0,
+    0,
+    null,
+    1,
+    0,
+    0,
+    null,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    null,
+    2,
+    0,
+    0,
+    null,
+    1,
+    0,
+    0,
+    null,
+    1,
+    0,
+    0,
+    0,
+    1,
+    2,
+    2,
+    null,
+    1,
+    1,
+    1,
+    null,
+    0,
+    1,
+    1,
+    null,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    1,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    2,
+    null,
+    null,
+    null,
+    2,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  "row": [
+   [
+    1,
+    1,
+    2,
+    2,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    2,
+    2,
+    3,
+    1,
+    1,
+    1,
+    2,
+    0,
+    1,
+    1,
+    2,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    1,
+    null,
+    2,
+    null,
+    1,
+    null,
+    2,
+    null,
+    2,
+    null,
+    3,
+    null,
+    null,
+    null,
+    null,
+    null,
+    1,
+    null,
+    2,
+    null,
+    1,
+    null,
+    2,
+    null,
+    2,
+    null,
+    3,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  "text": [
+   [
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    null,
+    null,
+    0,
+    0,
+    null,
+    null,
+    0,
+    0,
+    0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    null,
+    null,
+    0,
+    0,
+    null,
+    null,
+    0,
+    0,
+    0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    null,
+    null,
+    0,
+    0,
+    null,
+    null,
+    0,
+    0,
+    0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    null,
+    null,
+    null,
+    0,
+    null,
+    null,
+    null,
+    0
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  ]
+ },
+ "herbs": [
+  "fang_feng",
+  "fu_ling",
+  "niu_xi"
+ ],
+ "missing_chapter": 38,
+ "observed": {
+  "chapter": [
+   {
+    "0": 3800,
+    "1": 1740,
+    "2": 4,
+    "None": 343
+   },
+   {
+    "0": 807,
+    "1": 717,
+    "2": 406,
+    "3": 44,
+    "4": 1,
+    "None": 3912
+   }
+  ],
+  "formula": [
+   {
+    "0": 3800,
+    "1": 2087
+   },
+   {
+    "0": 807,
+    "1": 912,
+    "2": 516,
+    "3": 54,
+    "4": 1,
+    "None": 3597
+   }
+  ],
+  "row": [
+   {
+    "0": 3800,
+    "1": 2087
+   },
+   {
+    "0": 807,
+    "1": 997,
+    "2": 640,
+    "3": 101,
+    "4": 2,
+    "None": 3340
+   }
+  ],
+  "text": [
+   {
+    "0": 3800,
+    "None": 2087
+   },
+   {
+    "0": 807,
+    "None": 5080
+   }
+  ]
+ },
+ "replays": 44223,
+ "triples": 5887
+}

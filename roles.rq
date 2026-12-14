@@ -1,0 +1,7 @@
+PREFIX : <https://example.org/tcm-audit/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?slot ?value ?pointer WHERE {
+  ?g prov:wasDerivedFrom <https://bencaodian.org/data/v1/formulas.json> ;
+     :jsonPointer ?pointer .
+  GRAPH ?g { ?slot :role ?value }
+}

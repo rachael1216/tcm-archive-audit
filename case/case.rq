@@ -1,0 +1,21 @@
+PREFIX : <https://example.org/signed-lineage/case#>
+
+SELECT ?coding (?support = 1 AS ?positive)
+    ((?denial = 1 || (?includeDissent && ?dissent = 1)) AS ?negative)
+WHERE {
+    VALUES (?coding ?includeDissent) {
+        ("strict" false)
+        ("dissent-inclusive" true)
+    }
+    {
+        SELECT (COALESCE(MAX(IF(?stance = :attestsInclusion, 1, 0)), 0) AS ?support)
+            (COALESCE(MAX(IF(?stance = :deniesInclusion, 1, 0)), 0) AS ?denial)
+            (COALESCE(MAX(IF(?stance = :questionsInclusion, 1, 0)), 0) AS ?dissent)
+        WHERE {
+            ?occurrence :sourceDocument ?document .
+            GRAPH ?occurrence { :guiZhiJiaGeGenTang ?stance :maHuang . }
+            FILTER(?document IN (:songText, :fangText))
+        }
+    }
+}
+ORDER BY ?coding

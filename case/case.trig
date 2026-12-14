@@ -1,0 +1,30 @@
+@prefix : <https://example.org/signed-lineage/case#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+:guiZhiJiaGeGenTang rdfs:label "桂枝加葛根湯"@zh .
+:maHuang rdfs:label "麻黃"@zh .
+
+:songText dcterms:title "Shang Han Lun, Song recension" ;
+    dcterms:source <https://upload.wikimedia.org/wikipedia/commons/6/63/SSID-12624062_%E5%BD%B1%E5%8D%B0%E5%82%B7%E5%AF%92%E8%AB%96.pdf#page=78> .
+:fangText dcterms:title "Shang Han Lun Tiao Bian, Siku Quanshu edition" ;
+    dcterms:source <https://zh.wikisource.org/zh-hant/%E5%82%B7%E5%AF%92%E8%AB%96%E6%A2%9D%E8%BE%A8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B701> .
+
+:recipe :sourceDocument :songText ;
+    :textualRole "ingredient list" ;
+    :locator "Volume 2, clause 14 (modern numbering), formula 3, PDF page 78" ;
+    :excerpt "麻黃"@zh .
+:note :sourceDocument :songText ;
+    dcterms:creator "Lin Yi and colleagues" ;
+    :textualRole "editorial note" ;
+    :locator "Volume 2, editorial note following formula 3, signed 臣億等謹按, PDF pages 78–79" ;
+    :excerpt "恐非本意"@zh, "恐是桂枝中但加葛根耳"@zh .
+:fang :sourceDocument :fangText ;
+    dcterms:creator "Fang Youzhi" ;
+    :textualRole "commentary" ;
+    :locator "Volume 1, clauses 55–56 (Wikisource revision 763088)" ;
+    :excerpt "以其無麻黃"@zh .
+
+:recipe { :guiZhiJiaGeGenTang :attestsInclusion :maHuang . }
+:note { :guiZhiJiaGeGenTang :questionsInclusion :maHuang . }
+:fang { :guiZhiJiaGeGenTang :deniesInclusion :maHuang . }

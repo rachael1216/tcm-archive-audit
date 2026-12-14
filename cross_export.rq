@@ -1,0 +1,20 @@
+PREFIX : <https://example.org/tcm-audit/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?slot ?catalogueRole ?graphRole WHERE {
+  {
+    SELECT ?slot ?catalogueRole WHERE {
+      ?a prov:wasDerivedFrom <https://bencaodian.org/data/v1/formulas.json> ;
+         :slot ?slot .
+      GRAPH ?a { ?slot :role ?catalogueRole }
+    }
+  }
+  {
+    SELECT ?slot ?graphRole WHERE {
+      ?b prov:wasDerivedFrom <https://bencaodian.org/data/v1/relationships.json> ;
+         :slot ?slot .
+      GRAPH ?b { ?slot :role ?graphRole }
+    }
+  }
+  FILTER (?catalogueRole != ?graphRole)
+}
+ORDER BY ?slot

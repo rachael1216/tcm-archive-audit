@@ -1,0 +1,346 @@
+{
+  "concentration": [
+    [
+      "bei_ji_qian_jin_yao_fang",
+      9,
+      2
+    ],
+    [
+      "ben_cao_yan_yi",
+      8,
+      1
+    ],
+    [
+      "chong_ding_tong_su_shang_han_lun",
+      8,
+      1
+    ],
+    [
+      "ci_shi_nan_zhi",
+      9,
+      1
+    ],
+    [
+      "dan_xi_xin_fa",
+      11,
+      3
+    ],
+    [
+      "fu_qing_zhu_nv_ke",
+      10,
+      1
+    ],
+    [
+      "fu_ren_da_quan_liang_fang",
+      4,
+      1
+    ],
+    [
+      "ji_sheng_fang",
+      10,
+      1
+    ],
+    [
+      "jiao_zhu_fu_ren_liang_fang",
+      11,
+      1
+    ],
+    [
+      "jin_gui_yao_lue",
+      29,
+      5
+    ],
+    [
+      "jing_yue_quan_shu",
+      22,
+      3
+    ],
+    [
+      "lan_shi_mi_cang",
+      5,
+      1
+    ],
+    [
+      "nei_ke_zhai_yao",
+      14,
+      2
+    ],
+    [
+      "pi_wei_lun",
+      32,
+      5
+    ],
+    [
+      "pu_ji_ben_shi_fang",
+      4,
+      1
+    ],
+    [
+      "shang_han_liu_shu",
+      11,
+      1
+    ],
+    [
+      "shang_han_lun",
+      161,
+      31
+    ],
+    [
+      "she_sheng_zhong_miao_fang",
+      9,
+      1
+    ],
+    [
+      "su_wen_bing_ji_qi_yi_bao_ming_ji",
+      11,
+      2
+    ],
+    [
+      "tai_ping_hui_min_he_ji_ju_fang",
+      118,
+      16
+    ],
+    [
+      "tong_su_shang_han_lun",
+      10,
+      1
+    ],
+    [
+      "wai_ke_zheng_zhi_quan_sheng_ji",
+      7,
+      1
+    ],
+    [
+      "wai_ke_zheng_zong",
+      13,
+      1
+    ],
+    [
+      "wen_bing_tiao_bian",
+      49,
+      7
+    ],
+    [
+      "wen_re_jing_wei",
+      11,
+      1
+    ],
+    [
+      "xiao_er_yao_zheng_zhi_jue",
+      10,
+      2
+    ],
+    [
+      "xu_ming_yi_lei_an",
+      6,
+      1
+    ],
+    [
+      "yi_fang_ji_jie",
+      83,
+      11
+    ],
+    [
+      "yi_fang_kao",
+      8,
+      1
+    ],
+    [
+      "yi_lin_gai_cuo",
+      35,
+      4
+    ],
+    [
+      "yi_xue_zhong_zhong_can_xi_lu",
+      12,
+      1
+    ],
+    [
+      "za_bing_zheng_zhi_xin_yi",
+      11,
+      1
+    ]
+  ],
+  "distinct_roles": {
+    "1": 81,
+    "2": 43,
+    "3": 31,
+    "4": 3
+  },
+  "full": {
+    "1": 110,
+    "2": 1,
+    "4": 1
+  },
+  "full_book": {
+    "1": 106,
+    "2": 4,
+    "3": 1,
+    "4": 1
+  },
+  "full_examples": {
+    "dang_gui_bu_xue_tang": [
+      "dang_gui_bu_xue_tang",
+      "gui_pi_tang",
+      "shi_quan_da_bu_tang",
+      "bu_yang_huan_wu_tang"
+    ],
+    "liu_wei_di_huang_wan": [
+      "liu_wei_di_huang_wan",
+      "jin_gui_shen_qi_wan"
+    ]
+  },
+  "loss": {
+    "chapter": {
+      "bei_ji_qian_jin_yao_fang": 87,
+      "ben_cao_yan_yi": 89,
+      "chong_ding_tong_su_shang_han_lun": 89,
+      "ci_shi_nan_zhi": 89,
+      "dan_xi_xin_fa": 87,
+      "fu_qing_zhu_nv_ke": 89,
+      "fu_ren_da_quan_liang_fang": 89,
+      "ji_sheng_fang": 89,
+      "jiao_zhu_fu_ren_liang_fang": 89,
+      "jin_gui_yao_lue": 87,
+      "jing_yue_quan_shu": 89,
+      "lan_shi_mi_cang": 89,
+      "nei_ke_zhai_yao": 87,
+      "pi_wei_lun": 87,
+      "pu_ji_ben_shi_fang": 89,
+      "shang_han_liu_shu": 89,
+      "shang_han_lun": 77,
+      "she_sheng_zhong_miao_fang": 89,
+      "su_wen_bing_ji_qi_yi_bao_ming_ji": 88,
+      "tai_ping_hui_min_he_ji_ju_fang": 82,
+      "tong_su_shang_han_lun": 89,
+      "wai_ke_zheng_zhi_quan_sheng_ji": 89,
+      "wai_ke_zheng_zong": 89,
+      "wen_bing_tiao_bian": 86,
+      "wen_re_jing_wei": 88,
+      "xiao_er_yao_zheng_zhi_jue": 90,
+      "xu_ming_yi_lei_an": 89,
+      "yi_fang_ji_jie": 81,
+      "yi_fang_kao": 89,
+      "yi_lin_gai_cuo": 85,
+      "yi_xue_zhong_zhong_can_xi_lu": 89,
+      "za_bing_zheng_zhi_xin_yi": 89
+    },
+    "formula": {
+      "bei_ji_qian_jin_yao_fang": 111,
+      "ben_cao_yan_yi": 111,
+      "chong_ding_tong_su_shang_han_lun": 111,
+      "ci_shi_nan_zhi": 111,
+      "dan_xi_xin_fa": 109,
+      "fu_qing_zhu_nv_ke": 111,
+      "fu_ren_da_quan_liang_fang": 111,
+      "ji_sheng_fang": 111,
+      "jiao_zhu_fu_ren_liang_fang": 111,
+      "jin_gui_yao_lue": 109,
+      "jing_yue_quan_shu": 109,
+      "lan_shi_mi_cang": 111,
+      "nei_ke_zhai_yao": 111,
+      "pi_wei_lun": 109,
+      "pu_ji_ben_shi_fang": 111,
+      "shang_han_liu_shu": 111,
+      "shang_han_lun": 89,
+      "she_sheng_zhong_miao_fang": 111,
+      "su_wen_bing_ji_qi_yi_bao_ming_ji": 110,
+      "tai_ping_hui_min_he_ji_ju_fang": 99,
+      "tong_su_shang_han_lun": 111,
+      "wai_ke_zheng_zhi_quan_sheng_ji": 111,
+      "wai_ke_zheng_zong": 111,
+      "wen_bing_tiao_bian": 105,
+      "wen_re_jing_wei": 111,
+      "xiao_er_yao_zheng_zhi_jue": 112,
+      "xu_ming_yi_lei_an": 112,
+      "yi_fang_ji_jie": 103,
+      "yi_fang_kao": 111,
+      "yi_lin_gai_cuo": 108,
+      "yi_xue_zhong_zhong_can_xi_lu": 111,
+      "za_bing_zheng_zhi_xin_yi": 111
+    },
+    "row": {
+      "bei_ji_qian_jin_yao_fang": 111,
+      "ben_cao_yan_yi": 111,
+      "chong_ding_tong_su_shang_han_lun": 112,
+      "ci_shi_nan_zhi": 111,
+      "dan_xi_xin_fa": 109,
+      "fu_qing_zhu_nv_ke": 111,
+      "fu_ren_da_quan_liang_fang": 111,
+      "ji_sheng_fang": 111,
+      "jiao_zhu_fu_ren_liang_fang": 111,
+      "jin_gui_yao_lue": 109,
+      "jing_yue_quan_shu": 109,
+      "lan_shi_mi_cang": 111,
+      "nei_ke_zhai_yao": 111,
+      "pi_wei_lun": 109,
+      "pu_ji_ben_shi_fang": 111,
+      "shang_han_liu_shu": 111,
+      "shang_han_lun": 93,
+      "she_sheng_zhong_miao_fang": 111,
+      "su_wen_bing_ji_qi_yi_bao_ming_ji": 110,
+      "tai_ping_hui_min_he_ji_ju_fang": 103,
+      "tong_su_shang_han_lun": 111,
+      "wai_ke_zheng_zhi_quan_sheng_ji": 111,
+      "wai_ke_zheng_zong": 111,
+      "wen_bing_tiao_bian": 105,
+      "wen_re_jing_wei": 111,
+      "xiao_er_yao_zheng_zhi_jue": 112,
+      "xu_ming_yi_lei_an": 112,
+      "yi_fang_ji_jie": 104,
+      "yi_fang_kao": 111,
+      "yi_lin_gai_cuo": 108,
+      "yi_xue_zhong_zhong_can_xi_lu": 111,
+      "za_bing_zheng_zhi_xin_yi": 111
+    },
+    "text": {
+      "bei_ji_qian_jin_yao_fang": 35,
+      "ben_cao_yan_yi": 36,
+      "chong_ding_tong_su_shang_han_lun": 36,
+      "ci_shi_nan_zhi": 36,
+      "dan_xi_xin_fa": 36,
+      "fu_qing_zhu_nv_ke": 36,
+      "fu_ren_da_quan_liang_fang": 36,
+      "ji_sheng_fang": 36,
+      "jiao_zhu_fu_ren_liang_fang": 35,
+      "jin_gui_yao_lue": 36,
+      "jing_yue_quan_shu": 36,
+      "lan_shi_mi_cang": 36,
+      "nei_ke_zhai_yao": 35,
+      "pi_wei_lun": 37,
+      "pu_ji_ben_shi_fang": 36,
+      "shang_han_liu_shu": 36,
+      "shang_han_lun": 37,
+      "she_sheng_zhong_miao_fang": 35,
+      "su_wen_bing_ji_qi_yi_bao_ming_ji": 34,
+      "tai_ping_hui_min_he_ji_ju_fang": 35,
+      "tong_su_shang_han_lun": 36,
+      "wai_ke_zheng_zhi_quan_sheng_ji": 36,
+      "wai_ke_zheng_zong": 36,
+      "wen_bing_tiao_bian": 37,
+      "wen_re_jing_wei": 35,
+      "xiao_er_yao_zheng_zhi_jue": 35,
+      "xu_ming_yi_lei_an": 36,
+      "yi_fang_ji_jie": 37,
+      "yi_fang_kao": 35,
+      "yi_lin_gai_cuo": 37,
+      "yi_xue_zhong_zhong_can_xi_lu": 36,
+      "za_bing_zheng_zhi_xin_yi": 35
+    }
+  },
+  "triple": {
+    "1": 5693,
+    "2": 183,
+    "3": 9,
+    "4": 1,
+    "5": 1
+  },
+  "triple_book": {
+    "1": 4970,
+    "2": 691,
+    "3": 183,
+    "4": 38,
+    "5": 4,
+    "6": 1
+  }
+}
